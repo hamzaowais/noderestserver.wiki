@@ -14,19 +14,26 @@ Welcome to the noderestserver wiki!
 Response: 
 ![](https://github.com/hamzaowais/noderestserver/blob/master/img/cederPointJSON.png?raw=true) 
 
-###  Sample URL: localhost:3000/getWithoutCallback
- 
- 
-Response:
 
-###  Sample URL: localhost:3000/getWithCallback
+
+###  Sample URL: localhost:3000/getWithoutCallback
 Response:
 
 ![](https://github.com/hamzaowais/noderestserver/blob/master/img/getWithoutCallback.png?raw=true)
 
+ 
+
 Terminal Log(console.log):  
 ![](https://github.com/hamzaowais/noderestserver/blob/master/img/terminalResponce.png?raw=true)
 
+ 
+ 
+###  Sample URL: localhost:3000/getWithCallback
+ 
+Response: 
+![](https://github.com/hamzaowais/noderestserver/blob/master/img/getwithCallback.png?raw=true)
 
-
-
+ 
+ 
+Terminal Log(console.log):  
+![](https://github.com/hamzaowais/noderestserver/blob/master/img/terminalResoponce1.png?raw=true)
