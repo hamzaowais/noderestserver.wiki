@@ -26,7 +26,7 @@ Response:
  
 
 Terminal Log(console.log):  
-![](https://github.com/hamzaowais/noderestserver/blob/master/img/terminalResponce11.png?raw=true)
+![](https://github.com/hamzaowais/noderestserver/blob/master/img/terminalResponce12.png?raw=true)
 
  
  
@@ -38,4 +38,4 @@ Response:
  
  
 Terminal Log(console.log):  
-![](https://github.com/hamzaowais/noderestserver/blob/master/img/terminalResoponce12.png?raw=true)
+![](https://github.com/hamzaowais/noderestserver/blob/master/img/terminalResoponce11.png?raw=true)
